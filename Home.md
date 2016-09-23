@@ -1,3 +1,4 @@
+```java
 class MainActivity extends BluetoothActivity {
   BluetoothManager bluetoothManager;
     receiceMessage rm;
@@ -69,7 +70,7 @@ public void disconnect(View v) //Button for disconnecting
  {
    Toast.makeText(getApplicationContext(), bm.disconnect(),Toast.LENGTH_LONG).show();
 }
-
+    
 }
     class receiceMessage implements Observer {
         @Override
@@ -93,3 +94,4 @@ public void disconnect(View v) //Button for disconnecting
         }
     }
 }
+```
